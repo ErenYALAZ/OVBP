@@ -13,8 +13,6 @@
 
 <br/>
 
-> **Magna Seating** bünyesindeki çalışanların yurt dışı iş seyahati vize başvurularını  
-> uçtan uca dijital ortamda yönetmek için geliştirilmiş kurumsal web uygulaması.
 
 </div>
 
@@ -183,11 +181,7 @@ OVBP/
 
 ---
 
-### ⚠️ Yasal Uyarı
 
-Bu yazılım münhasıran **Magna Seating** için geliştirilmiştir.  
-Tüm fikri mülkiyet hakları **5846 Sayılı FSEK** uyarınca **Eren Yalaz**'a aittir.  
-İzinsiz kullanım, kopyalama veya dağıtım halinde yasal işlem başlatılacaktır.
 
 ---
 
