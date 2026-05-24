@@ -1,0 +1,36 @@
+# Ortam & Şifreler
+.env
+.env.local
+.env.production
+secrets.php
+
+# Yüklemeler (kullanıcı dosyaları)
+uploads/
+
+# Bağımlılıklar (composer install ile gelir)
+vendor/
+node_modules/
+
+# Veritabanı dökümleri
+*.sql
+*.sql.gz
+
+# macOS sistem dosyaları
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Log dosyaları
+*.log
+/logs/
+
+# Cache & geçici dosyalar
+/cache/
+/tmp/
+*.tmp
+
+# IDE dosyaları
+.idea/
+.vscode/
+*.swp
+*.swo

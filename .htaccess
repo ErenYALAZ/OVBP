@@ -1,0 +1,14 @@
+<FilesMatch "\.(sql|md|ini|json|log|sh|bat)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Gizli dosyalara erişimi engelle (örneğin .env, .git vs)
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+<FilesMatch "^(secrets|db)\.php$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
